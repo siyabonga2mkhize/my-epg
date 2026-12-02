@@ -7,7 +7,7 @@ IPTV master pipeline (stdlib only, Python 3.8+).
   python build_master.py epg      # match EPG ids -> tivimate_master_epg_ready.m3u
   python build_master.py customepg  # trim EPG to your channels -> my_custom_epg.xml.gz (upload to GitHub)
   python build_master.py epg --url https://raw.githubusercontent.com/<you>/<repo>/main/my_custom_epg.xml.gz
-  python build_master.py add FILE_OR_URL [--group NAME]   # add your own channels to english list, then run `check`
+  python build_master.py add FILE_OR_URL [--group NAME] [--english]   # add your own channels to english list, then run `check`
   python build_master.py all      # fetch + check + epg + customepg
 
 Run it from the folder holding your m3u files. Run `check` from the network you
@@ -240,6 +240,12 @@ def cmd_add(args):
     src = args.source
     text = http_get(src, 120).decode("utf-8", "ignore") if src.startswith("http") else open(src, encoding="utf-8", errors="ignore").read()
     ents = parse_m3u(text)
+    if args.english:  # keep only streams iptv-org lists as English (matched by stream URL or tvg-id)
+        eng = parse_m3u(http_get(ENGLISH_LIST, 120).decode("utf-8", "ignore"))
+        eu, ei = {url_key(x.url) for x in eng}, {x.attr("tvg-id") for x in eng if x.attr("tvg-id")}
+        kept = [e for e in ents if url_key(e.url) in eu or (e.attr("tvg-id") and e.attr("tvg-id") in ei)]
+        print(f"English filter: {len(kept)} of {len(ents)} kept")
+        ents = kept
     out = []
     for e in ents:
         name = e.name
@@ -423,6 +429,7 @@ if __name__ == "__main__":
     ap.add_argument("step", choices=["fetch", "check", "epg", "customepg", "add", "all"])
     ap.add_argument("source", nargs="?", help="for `add`: m3u file path or URL")
     ap.add_argument("--group", default="Added", help="for `add`: group-title for channels that have none")
+    ap.add_argument("--english", action="store_true", help="for `add`: keep only channels iptv-org lists as English")
     ap.add_argument("--workers", type=int, default=40)
     ap.add_argument("--timeout", type=float, default=10)
     ap.add_argument("--url", default=CUSTOM_EPG_URL, help="x-tvg-url written into tivimate_master_epg_ready.m3u (default: your GitHub raw my_custom_epg.xml.gz)")
