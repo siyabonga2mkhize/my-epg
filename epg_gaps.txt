@@ -1,0 +1,301 @@
+00s Replay	00sReplay.us@SD
+1KZN TV	1KZNTV.za@SD
+30A Georgia Hollywood Review	30AGeorgiaHollywoodReview.us@SD
+30A Golf Kingdom	30AGolfKingdom.us@SD
+30A Investment Pitch	30AInvestmentPitch.us@SD
+30A Lionel Nation	30ALionelNation.us@SD
+30A Loomered TV	30ALoomeredTV.us@SD
+30A TV Classic Movies	30ATVClassicMovies.us@SD
+50 Cent Action	50CentAction.us@SD
+70s Cinema	70sCinema.us@SD
+80s Rewind	80sRewind.us@SD
+90's Kids	90sKids.us@SD
+90s Kids TV 2	6452c77ed3fdde00080eb3a8
+90s Throwback	90sThrowback.us@SD
+ABC News Live 1	ABCNewsLive1.us@SD
+ABC News Live 10	ABCNewsLive10.us@SD
+ABC News Live 2	ABCNewsLive2.us@SD
+ABC News Live 3	ABCNewsLive3.us@SD
+ABC News Live 4	ABCNewsLive4.us@SD
+ABC News Live 5	ABCNewsLive5.us@SD
+ABC News Live 6	ABCNewsLive6.us@SD
+ABC News Live 7	ABCNewsLive7.us@SD
+ABC News Live 8	ABCNewsLive8.us@SD
+ABC News Live 9	ABCNewsLive9.us@SD
+ABN Bible Movies Channel	ABNBibleMoviesChannel.us@SD
+ACL Cornhole TV	ACL.Cornhole.TV.us
+ACTV (United States)	ACTV.us@SD
+AMC Thrillers	AMCThrillers.us@SD
+ARTFLIX Movie Classics	ARTFLIXMovieClassics.us@SD
+ATXN1	ATXN1.us@SD
+ATXN2	ATXN2.us@SD
+AVI Rewind	AVIRewind.us@SD
+AccessVision Channel 17	AccessVisionChannel17.us@SD
+America's Voice	AmericasVoice.us@SD
+America's Voice News	AmericasVoiceNews.us@SD
+American Horrors	AmericanHorrors.us@SD
+American Ninja Warrior	AmericanNinjaWarrior.us@SD
+Ameritrade	Ameritrade.us@SD
+Aneflix Live	AneflixLive.us@HD
+BATV Government Channel	BATVGovernmentChannel.us@SD
+BEK News	BEKNews.us@SD
+BEK Sports West	BEKSports.us@West
+BET Cinema	BETCinema.us@SD
+BET Comedy Movies	BETComedyMovies.us@SD
+BET Visionaries	BETVisionaries.us@SD
+BOKTV	BOKTV.za@SD
+BPTV	BPTV.us@SD
+BTL TV (Netherlands)	BTLTV.nl@SD
+BX Inform	BXInform.us@SD
+Baby Shark TV	BabySharkTV.us@SD
+Battlestar Galactica	BattlestarGalactica.us@SD
+Bellator MMA	BellatorMMA.us@SD
+Blaze Live	BlazeLive.us@SD
+Bloomberg TV Live Event	BloombergTV.us@LiveEvent
+Bloomberg TV Politics Live Event	BloombergTV.us@PoliticsLiveEvent
+Bonanza	Bonanza.us@SD
+Bonanza CA	Bonanza.us@CA
+Boomerang (United States)	Boomerang.us@SD
+Botflix Kids	BotflixKids.us@HD
+Botflix News Network	BotflixNewsNetwork.us@HD
+Botflix TV	BotflixTV.us@HD
+Brat TV	BratTV.us@SD
+Business Rockstars	Business.Rockstars.distro
+CBS News Baltimore	CBSNewsBaltimore.us@SD
+CBS News Bay Area	CBSNewsBayArea.us@SD
+CBS News Boston	CBSNewsBoston.us@SD
+CBS News Colorado	CBSNewsColorado.us@SD
+CBS News Detroit	CBSNewsDetroit.us@SD
+CBS News Los Angeles	CBSNewsLosAngeles.us@SD
+CBS News Miami	CBSNewsMiami.us@SD
+CBS News Minnesota	CBSNewsMinnesota.us@SD
+CBS News New York	CBSNewsNewYork.us@SD
+CBS News Sacramento	CBSNewsSacramento.us@SD
+CFM TV Channel 98	CFMTVChannel98.us@SD
+CMAC 3	CMAC3.us@SD
+CMAP Channel 17	CMAPChannel17.us@SD
+COStv	COStv.us@SD
+CT-N Court Feed	CTNCourtFeed.us@SD
+CT-N Live Stream 2	CTNLiveStream2.us@SD
+CT-N TV Conneticut	CTNTVConneticut.us@SD
+Camp Spoopy	CampSpoopy.us@SD
+Capital City Connection Montgomery	CapitalCityConnectionMontgomery.us@SD
+Cartoon Cartoons	CartoonCartoons.us@SD
+Channel 10 (United States)	Channel10.us@SD
+Channel 18 GAC	Channel18GAC.us@SD
+Charge!	Charge.us@SD
+Christian Youth Channel CYC	ChristianYouthChannelCYC.us@SD
+Cine Romantico	CineRomantico.us@SD
+Cine Sony	CineSony.us@SD
+Cinemax (United States) West	Cinemax.us@West
+Cinemax Classics	CinemaxClassics.us@East
+Cinemax Hits	CinemaxHits.us@East
+Cinevault 80s	Cinevault80s.us@SD
+City of Monroe Government Channel	CityofMonroeGovernmentChannel.us@SD
+City of Pompano Beach	CityofPompanoBeach.us@SD
+CityTV 20 Santa Monica	CityTV20SantaMonica.us@SD
+CityTV San Diego	CityTVSanDiego.us@SD
+CityTV Whittier	CityTVWhittier.us@SD
+Classic Movie Westerns	ClassicMovieWesterns.us@SD
+Classic Movies Channel	ClassicMoviesChannel.us@SD
+Cruz TV	CruzTV.us@SD
+DC Council Hearing Room 120	DCCouncilHearingRoom120.us@SD
+DCC	DCC.us@SD
+DUST	DUST.us@SD
+Denver 8 TV	Denver8TV.us@SD
+DerryTV 17	DerryTV17.us@SD
+Detroit Channel 10	DetroitChannel10.us@SD
+District of Columbia Network	DistrictofColumbiaNetwork.us@SD
+Dora TV	62e951258a26d40007b3034c
+Ebony TV by Lionsgate	EbonyTVbyLionsgate.us@SD
+Entertainment Tonight	EntertainmentTonight.us@SD
+EntrepreneurTV	EntrepreneurTV.us@SD
+FINTECH.TV	FINTECHTV.us@HD
+Flicks of Fury	FlicksofFury.us@SD
+FloHockey	FloHockey.us@HD
+FloRacing	FloRacing.us@HD
+Forever Kids	56171fafada51f8004c4b40f
+Fox Sports 1	FoxSports1.us@HD
+Free Stuff	FreeStuff.us@SD
+FrightFlix	FrightFlix.us@SD
+Garfield and Friends	GarfieldandFriends.us@US
+Giggle Mug	GiggleMug.us@SD
+Girlfriends Films	GirlfriendsFilms.us@SD
+Golazo Network	GolazoNetwork.us@SD
+Government TV 16	GovernmentTV16.us@SD
+Gravitas Movies	GravitasMovies.us@SD
+Greensboro TV	GreensboroTV.us@SD
+HCTV Government Channel	HCTVGovernmentChannel.us@SD
+Hallmark Movies & More	HallmarkMoviesMore.us@SD
+Hallmark Mystery	HallmarkMystery.us@East
+HappyKids	HappyKids.us@SD
+Hillsborough TV	HillsboroughTV.us@SD
+Homebase TV	HomebaseTV.za@SD
+IFC	IFC.us@East
+Kern County TV	KernCountyTV.us@SD
+Kids Movie Club	5db0ad56edc89300090d2ebb
+KidsFlix	KidsFlix.us@SD
+LEGO Kids TV	60fb01a24795a6000762fe83
+LGTV	LGTV.us@SD
+LN24SA	LN24SA.za@SD
+Lacrosse TV	LacrosseTV.us@SD
+Lake Havasu City 4	LakeHavasuCity4.us@SD
+Lego Channel	LegoChannel.us@SD
+Leominster TV Government	LeominsterTVGovernment.us@SD
+Lex TV	LexTV.us@SD
+Lifetime Movies	LifetimeMovies.us@East
+Little Stars Universe	51c75f7bb6f26ba1cd00002f
+LiveNOW from FOX	LiveNOWfromFOX.us@SD
+LoveworldSAT	LoveworldSAT.ng@SD
+MBC 3 USA	MBC3USA.us@SD
+MLB	MLB.us@SD
+Made In Hollywood	MadeInHollywood.us@SD
+Maverick Black Cinema	MaverickBlackCinema.us@SD
+MediBizTV	MediBizTV.in@SD
+Mega Extreno HD	MegaExtrenoHD.us@HD
+Midpen Media Center Channel 29	MidpenMediaCenterChannel29.us@SD
+Monroe County TV	MonroeCountyTV.us@SD
+MovieSphere	MovieSphere.us@US
+MovieSphere Gold WFXT	MovieSphereGold.us@WFXT
+MovieSphere UK	MovieSphere.us@UK
+MyTime Movie Network East	MyTimeMovieNetworkEast.us@SD
+NBC News NOW	NBC.NEWS.NOW.us
+NHRA TV	NHRA.TV.us
+NOST	NOST.us@SD
+NTD TV English	NTDTVEnglish.us@USA
+Naruto	Naruto.us@US
+Natick Government Channel	NatickGovernmentChannel.us@SD
+News Stream (Roku)	NewsStream.us@SD
+News of the World USA	NewsoftheWorld.us@USA
+News12 Conneticut	News12Conneticut.us@SD
+Newsmax 2 KPVM-LD	Newsmax2.us@KPVMLD
+Nick Jr. Pluto TV	5ca6748a37b88b269472dad9
+Nick Jr. Pluto TV CA	62bdb75c3afd1200079146a6
+Nickelodeon Pluto TV	5ca673e0d0bd6c2689c94ce3
+Nicktoons (United States) CA	654ca7f92c1d3300086b608c
+Ninja Kidz TV	NinjaKidzTV.us@SD
+NorCast Weather	NorCastWeather.us@HD
+NuView TV	NuViewTV.za@SD
+OAN Plus	OAN.Plus.us
+Olelo 49	Olelo49.us@SD
+Olelo 54	Olelo54.us@SD
+Orange Government Access TV	OrangeGovernmentAccessTV.us@SD
+OuterSphere	OuterSphere.us@SD
+PBR RidePass	PBRRidePass.us@SD
+PBS Kids	PBSKids.us@SD
+PBS Kids Alaska	PBSKidsAlaska.us@SD
+PBS Kids Eastern/Central	PBSKidsEasternCentral.us@SD
+PBS Kids Hawaii	PBSKidsHawaii.us@SD
+PBS Kids Mountain	PBSKidsMountain.us@SD
+PBS Kids Pacific	PBSKidsPacific.us@SD
+PCTV 26	PCTV26.us@SD
+PHLgovTV	PHLgovTV.us@SD
+PHXTV	PHXTV.us@SD
+Paramount Movie Channel	ParamountMovieChannel.us@SD
+Paramount Network (United States)	ParamountNetwork.us@East
+Paramount+ Picks	ParamountPlusPicks.us@SD
+Peppa Pig	5d14fb6c84dd37df3b4290c5
+Placid	Placid.us@EastHD
+Pluto Classic Movie Westerns	PlutoClassicMovieWesterns.us@CA
+Pluto TV Action	PlutoTVAction.us@US
+Pluto TV Anime	PlutoTVAnime.us@US
+Pluto TV Anime Movies	PlutoTVAnimeMovies.us@SD
+Pluto TV Comedy Movies	PlutoTVComedyMovies.us@CA
+Pluto TV Competition	PlutoTVCompetition.us@SD
+Pluto TV Crime Drama	PlutoTVCrimeDrama.us@SD
+Pluto TV Crime Movies	PlutoTVCrimeMovies.us@SD
+Pluto TV Cult Films (United States)	PlutoTVCultFilms.us@US
+Pluto TV Drama	PlutoTVDrama.us@US
+Pluto TV Franchise Favorites	PlutoTVFranchiseFavorites.us@SD
+Pluto TV Horror	PlutoTVHorror.us@US
+Pluto TV Horror CA	PlutoTVHorror.us@CA
+Pluto TV Icons	PlutoTVIcons.us@SD
+Pluto TV Juniorklubben	61c0b7eb8929e40007ff5125
+Pluto TV Juniorklubben DK	61c09a78bd194c0008decc28
+Pluto TV Juniorklubben NO	61c1d459fbb4b50007d24647
+Pluto TV Reaction	PlutoTVReaction.us@SD
+Pluto TV Retro Action Movies	PlutoTVRetroActionMovies.us@CA
+Pluto TV Retro Kid	6408b41b83f58900081d91ad
+Pluto TV Retro Toons GB	5c5c2b9d8002db3c3e0b1c6d
+Pluto TV Romance	PlutoTVRomance.us@US
+Pluto TV Sci-Fi	PlutoTVSciFi.us@US
+Pluto TV Sci-Fi CA	PlutoTVSciFi.us@CA
+Pluto TV Snooker 900 (United States)	PlutoTVSnooker900.us@CA
+Pluto TV Spotlight	PlutoTVSpotlight.us@SD
+Pluto TV Staff Picks	PlutoTVStaffPicks.us@SD
+Pluto TV Tecknade klassiker	67f5095a3481170e6843d95d
+Pluto TV Tecknat	61c0b6f028e94c000782684a
+Pluto TV Tegnefilm NO	61c1e914bf8c520007a93ff1
+Pluto TV Terror	PlutoTVTerror.us@SD
+Pluto TV Thrillers	PlutoTVThrillers.us@US
+Pluto TV Trending Now	PlutoTVTrendingNow.us@SD
+Pluto TV Ungdomsserier	67f3fc1707d2ba4121bd34a8
+Pluto TV Ungdomsserier DK	67f3fb1cdea1c5e0d588ac1b
+Pluto TV Ungdomsserier NO	67f3fb7d07d2ba4121bd0c8b
+Pluto TV Westerns	PlutoTVWesterns.us@US
+ROV TV	ROVTV.za@SD
+Rawhide	Rawhide.us@SD
+Rawhide CA	Rawhide.us@CA
+Reuters TV	ReutersTV.us@SD
+Runtime	Runtime.us@SD
+Ryan and Friends	RyanandFriends.us@SD
+SABC Lehae	SABCLehae.za@SD
+SC Currents	SCCurrents.us@SD
+SFGovTV	SFGovTV.us@SD
+SMCTV Channel 23	SMCTVChannel23.us@SD
+SPTV	SPTV.us@SD
+SYFY	SYFY.us@East
+Scares by Shudder	ScaresbyShudder.us@SD
+Schwab Network	Schwab.Network.distro
+Skwad Play	SkwadPlay.us@SD
+Slopes TV	Slopes.TV.distro
+Smurf TV	SmurfTV.us@SD
+Sony Movies (United States)	SonyMovies.us@SD
+SpongeBob SquarePants	SpongeBobSquarePants.us@CA
+Sports First TV	SportsFirstTV.us@SD
+Star Action	StarAction.us@SD
+Star Trek: Deep Space Nine	StarTrekDeepSpaceNine.us@SD
+Star Trek: The Next Generation	StarTrekTheNextGeneration.us@SD
+Star Trek: Voyager	StarTrekVoyager.us@SD
+Starz Kids & Family	StarzKidsFamily.us@East
+Strongman UK	Strongman.us@UK
+Super Simple Songs	SuperSimpleSongs.us@SD
+SvampBob Fyrkant	61c0ba0816e2fd00086cb6b1
+SvampeBob Firkant	61c09ac98a80a4000703f992
+SvampeBob Firkant NO	61c1d59a244e500007581861
+Swerve Sports	SwerveSports.us@SD
+TG Junior	TGJunior.us@SD
+TODAY All Day	TODAY.ALL.DAY.us
+TV BRICS English	TVBRICSEnglish.in@SD
+TV Land Drama	TVLandDrama.us@SD
+The First TV	TheFirstTV.us@SD
+The Wild Wild West	TheWildWildWest.us@SD
+The Young Turks	TheYoungTurks.us@SD
+Toon Time	ToonTime.us@SD
+ToonGoggles	ToonGoggles.us@SD
+Toonami Aftermath	ToonamiAftermath.us@East
+Toonami Aftermath West	ToonamiAftermath.us@West
+Tooncast	Tooncast.us@Panregional
+Top Stories by Newsy	TopStoriesbyNewsy.us@SD
+Tortues Ninja TV	62e9566e27ce19000732ec85
+Totally Turtles	5d0c16d686454ead733d08f8
+Totally Turtles CA	62e95265c9fd030007268fb9
+Universal Cinema	UNIVERSAL.CINEMA.HD..uy
+VoA TV	VoATV.us@SD
+W14DK-D 14.2	W14DKD142.us@SD
+WFTS-TV 32.1	WFTSTV321.us@HD
+WPLG 10.1	WPLG101.us@HD
+Watch it KID!	WatchitKID.us@SD
+Watch it Scream!	WatchitScream.us@SD
+WeatherNation	WeatherNation.us@SD
+WeatherSpy (United States)	Weather.Spy.us
+Whiplash Cinema	WhiplashCinema.us@SD
+World Poker Tour UK	World.Poker.Tour.us
+Wu Tang Collection	WuTangCollection.us@SD
+XFC TV	XFC.TV.distro
+YouDotGov	YouDotGov.us@SD
+Yuma Channel 72	YumaChannel72.us@SD
+Yuma Channel 73	YumaChannel73.us@SD
+Yuma77	Yuma77.us@SD
+beIN SPORTS XTRA	beINSportsXtra.au
+pocket.watch	pocketwatch.us@SD

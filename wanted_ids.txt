@@ -1,11 +1,19 @@
 00sReplay.us@SD	00s Replay	1
-30AGeorgiaHollywoodReview.us@SD	30A Georgia Hollywood Review	0
-30AGolfKingdom.us@SD	30A Golf Kingdom	0
+1KZNTV.za@SD	1KZN TV	1
+30ADarcizzleOffshore.us@SD	30A Darcizzle Offshore	0
+30AGeorgiaHollywoodReview.us@SD	30A Georgia Hollywood Review	1
+30AGolfKingdom.us@SD	30A Golf Kingdom	1
+30AInvestmentPitch.us@SD	30A Investment Pitch	1
+30ALionelNation.us@SD	30A Lionel Nation	1
+30ALoomeredTV.us@SD	30A Loomered TV	1
+30ALuxeLifeDiscovered.us@SD	30A Luxe Life Discovered	0
 30AMusic.us@SD	30A Music	0
+30ARidiculousTV.us@SD	30A Ridiculous TV	0
 30ASidewalks.us@SD	30A Sidewalks	0
 30ATVClassicMovies.us@SD	30A TV Classic Movies	1
 30ATelevisionChannel.us@SD	30A Television Channel	0
-360TuneBox.cz	360TuneBox	0
+30ATheBeachShow.us@SD	30A The Beach Show	0
+30AWeLoveCars.us@SD	30A We Love Cars	0
 48Hours.us@CA	48 Hours CA	0
 50CentAction.us@SD	50 Cent Action	1
 51c75f7bb6f26ba1cd00002f	Little Stars Universe	1
@@ -41,282 +49,494 @@
 80sRewind.us@SD	80s Rewind	1
 90sKids.us@SD	90's Kids	1
 90sThrowback.us@SD	90s Throwback	1
-981PearlFM.sx@SD	98.1 Pearl FM	0
 A&E.br	A&E	0
-A1.HD.[RU].ua	A1	0
-ABCEntertains.au@Sydney	ABC Entertains	1
-ABCKids.au@Sydney	ABC Kids	1
-ABCTVPlus.au@Sydney	ABC TV Plus	0
+ABC.us@KAAL	ABC KAAL	0
+ABC.us@KATC	ABC KATC	0
+ABC.us@KEROTV	ABC KERO-TV	0
+ABC.us@KGTV	ABC KGTV	0
+ABC.us@KGUNTV	ABC KGUN-TV	0
+ABC.us@KITV	ABC KITV	0
+ABC.us@KIVITV	ABC KIVI-TV	0
+ABC.us@KMGHTV	ABC KMGH-TV	0
+ABC.us@KSTPTV	ABC KSTP-TV	0
+ABC.us@KTRKTV	ABC KTRK-TV	0
+ABC.us@KXXV	ABC KXXV	0
+ABC.us@WCPOTV	ABC WCPO-TV	0
+ABC.us@WDIODT	ABC WDIO-DT	0
+ABC.us@WEWSTV	ABC WEWS-TV	0
+ABC.us@WMARTV	ABC WMAR-TV	0
+ABC.us@WTVQDT	ABC WTVQ-DT	0
+ABC.us@WTXLTV	ABC WTXL-TV	0
+ABC.us@WWAY	ABC WWAY	0
+ABCNewsLive1.us@SD	ABC News Live 1	1
+ABCNewsLive10.us@SD	ABC News Live 10	1
+ABCNewsLive2.us@SD	ABC News Live 2	1
+ABCNewsLive3.us@SD	ABC News Live 3	1
+ABCNewsLive4.us@SD	ABC News Live 4	1
+ABCNewsLive5.us@SD	ABC News Live 5	1
+ABCNewsLive6.us@SD	ABC News Live 6	1
+ABCNewsLive7.us@SD	ABC News Live 7	1
+ABCNewsLive8.us@SD	ABC News Live 8	1
+ABCNewsLive9.us@SD	ABC News Live 9	1
+ABNAfrica.us@SD	ABN Africa	0
 ABNBibleMoviesChannel.us@SD	ABN Bible Movies Channel	1
-ACC.Digital.Network.us2	ACC Digital Network	0
+ACC.Digital.Network.us2	ACC Digital Network	1
 ACE.TV.us2	Ace TV KCKS-LD	0
 ACECountryRadio.us@KPVMLD	ACE Country Radio KPVM-LD	0
-ACL.Cornhole.TV.us	ACL Cornhole TV	0
+ACL.Cornhole.TV.us	ACL Cornhole TV	1
+ACTV.us@SD	ACTV (United States)	1
+AFTV.us@SD	AFTV	0
+AFV.us@SD	AFV	0
+AKCTV.us@SD	AKC TV	0
+AKCTVMeettheBreeds.us@SD	AKC TV Meet the Breeds	0
+AKCTVPuppies.us@SD	AKC TV Puppies	0
 AMCThrillers.us@SD	AMC Thrillers	1
 AMG.TV.us2	AMG TV	0
-APTV.gh@SD	AP TV	0
+AMGATV.us@SD	AMGA TV	0
 ARTFLIXMovieClassics.us@SD	ARTFLIX Movie Classics	1
+ATXN1.us@SD	ATXN1	1
+ATXN2.us@SD	ATXN2	1
+ATXN3.us@SD	ATXN3	0
 AVIRewind.us@SD	AVI Rewind	1
+AWE.Plus.us2	AWE Plus KPVM-LD	0
+AWE.ae	AWE	0
+AWEInternational.us@SD	AWE International	0
 AXN.White.bg	AXN White (United States)	0
 AXS.TV.us2	AXS TV	0
 AbsoluteRealitybyWETV.us@SD	Absolute Reality by WE TV	0
 AcapulcoShore.us@US	Acapulco Shore US	0
+Access19.us@SD	Access 19	0
+Access4PAC.us@SD	Access 4 PAC	0
+AccessHumboldt.us@SD	Access Humboldt	0
+AccessNashua.us@SD	Access Nashua	0
+AccessVisionChannel16.us@SD	AccessVision Channel 16	0
+AccessVisionChannel17.us@SD	AccessVision Channel 17	1
 AfroLandTV.us	AfroLandTV	0
-AfrobeatTVEntertainment.uk@SD	Afrobeat TV Entertainment	0
-Al.Jazeera.English.HD.ae	Al Jazeera English	0
+Akaku53.us@SD	Akaku 53	0
+Akaku54.us@SD	Akaku 54	0
+Akaku55.us@SD	Akaku 55	0
+Al.Jazeera.English.HD.ae	Al Jazeera English	1
 AllRealitybyWEtv.us@SD	All Reality by WE tv	0
+AlmagdTVMiddleEast.us@SD	Almagd TV Middle East	0
+AlmagdTVNorthAmerica.us@SD	Almagd TV North America	0
 AlwaysFunnyVideos.us@SD	Always Funny Videos	0
+AmazingFactsTV.us@SD	Amazing Facts TV	0
+American.Heroes.Channel.HD.us2	American Heroes Channel	0
 AmericanHorrors.us@SD	American Horrors	1
-AmericanNinjaWarrior.us@SD	American Ninja Warrior	0
+AmericanNinjaWarrior.us@SD	American Ninja Warrior	1
 AmericasNextTopModel.us@CA	America's Next Top Model CA	0
 AmericasNextTopModel.us@SD	America's Next Top Model	0
+AmericasVoice.us@SD	America's Voice	1
+AmericasVoiceNews.us@SD	America's Voice News	1
+America’s.Test.Kitchen.us2	America's Test Kitchen	0
+Ameritrade.us@SD	Ameritrade	1
 Andromeda.us@UK	Andromeda UK	0
+AneflixLive.us@HD	Aneflix Live	1
 AngerManagementChannel.us@SD	Anger Management Channel	0
-AntenaPlayEvents.ro@SD	AntenaPlay Events	0
+Animal.Planet.HD.us2	Animal Planet (United States)	0
 AnthonyBourdainPartsUnknown.us@UK	Anthony Bourdain: Parts Unknown	0
-Aqlvoy.uz@SD	Aqlvoy	1
-AtlanticTV.tt@SD	Atlantic TV	0
-AtomicTV.ro@SD	Atomic TV	0
-AuctionHunters.de@GB	Auction Hunters (Germany) GB	0
+AspireTVLife.us@SD	Aspire TV Life	0
+AtlantaChannel.us@SD	Atlanta Channel	0
+Atlas.us@SD	Atlas	0
 BATVEducationalChannel.us@SD	BATV Educational Channel	0
-BBC.NEWS.HD.uk	BBC News Channel HD	0
-BBCDrama.uk@US	BBC Drama US	0
-BEKSports.us@West	BEK Sports West	0
+BATVGovernmentChannel.us@SD	BATV Government Channel	1
+BATVPublicChannel.us@SD	BATV Public Channel	0
+BBC.NEWS.HD.uk	BBC News Channel HD	1
+BEKNews.us@SD	BEK News	1
+BEKSports.us@West	BEK Sports West	1
 BETCinema.us@SD	BET Cinema	1
 BETClassicsPlutoTV.us@SD	BET Classics Pluto TV	0
 BETComedyMovies.us@SD	BET Comedy Movies	1
 BETPlutoTV.us@US	BET Pluto TV	0
+BETThrowbacks.us@SD	BET Throwbacks	0
 BETVisionaries.us@SD	BET Visionaries	1
+BHTV10.us@SD	BHTV10	0
+BHTV35.us@SD	BHTV35	0
+BIGCivicChannel.us@SD	BIG Civic Channel	0
+BIGCommunityChannel.us@SD	BIG Community Channel	0
+BMCHDTV.us@SD	BMC-HD TV	0
 BOKTV.za@SD	BOKTV	1
+BPTV.us@SD	BPTV	1
 BTLTV.nl@SD	BTL TV (Netherlands)	1
 BUTV10.us@SD	BUTV10	0
+BXArts.us@SD	BX Arts	0
+BXCulture.us@SD	BX Culture	0
+BXInform.us@SD	BX Inform	1
+BXInspire.us@SD	BX Inspire	0
+BXOmni.us@SD	BX Omni	0
+BYU-TV.us2	BYU TV	0
 BabyFirst.TV.us2	BabyFirst	1
 BabySharkTV.us@SD	Baby Shark TV	1
+Backstage.us@SD	Backstage	0
 BarRescue.us@CA	Bar Rescue CA	0
 BarRescue.us@SD	Bar Rescue	0
 Bark.TV.us	Bark TV	0
 BattlestarGalactica.us@SD	Battlestar Galactica	1
 Baywatch.ae	Baywatch	0
-BellatorMMA.us@SD	Bellator MMA	0
-BestofDanceTV.ee@SD	Best of Dance TV	0
+BeachTVFloridaAlabama.us@SD	Beach TV Florida & Alabama	0
+BeachTVKeyWestFloridaKeys.us@SD	Beach TV Key West & Florida Keys	0
+BeachTVMyrtleBeachTheGrandStrand.us@SD	Beach TV Myrtle Beach & The Grand Strand	0
+BeachTVPanamaCity.us@SD	Beach TV Panama City	0
+BellatorMMA.us@SD	Bellator MMA	1
+BerksCommunityTV.us@SD	Berks Community TV	0
+BestofBATVChannel.us@SD	Best of BATV Channel	0
 BestofDrPhil.us@SD	Best of Dr Phil	0
 BestofTheDrewBarrymoreShow.us@CA	Best of The Drew Barrymore Show	0
+BeverlyHillbillies.us@US	Beverly Hillbillies	0
 BeverlyHills90210.us@SD	Beverly Hills 90210	0
 BeyondtheGates.us@SD	Beyond the Gates	0
+Big.Ten.Network.HD.us2	Big Ten Network	0
 BigBrother.us@SD	Big Brother	0
+Binge.us@SD	Binge	0
+Biz.TV.us2	Biz TV	0
+BlackFamilySitcoms.us@SD	Black Family Sitcoms	0
 BlackInkCrew.us@SD	Black Ink Crew	0
-Bloomberg.TV.HD.(UK).be	Bloomberg TV+	0
+BlazeLive.us@SD	Blaze Live	1
+Bloomberg.TV.HD.(UK).be	Bloomberg TV+	1
+BloombergTV.us@LiveEvent	Bloomberg TV Live Event	1
+BloombergTV.us@PoliticsLiveEvent	Bloomberg TV Politics Live Event	1
 BlueBloods.us@SD	Blue Bloods	0
 Bonanza.us@CA	Bonanza CA	1
 Bonanza.us@SD	Bonanza	1
 Boomerang.us@SD	Boomerang (United States)	1
+BotflixKids.us@HD	Botflix Kids	1
+BotflixNewsNetwork.us@HD	Botflix News Network	1
 BotflixRadioo.us@HD	Botflix Radioo	0
 BotflixTV.us@HD	Botflix TV	1
+Bounce.us@SD	Bounce	0
 BratTV.us@SD	Brat TV	1
-CARTOON.NETWORK.at	Cartoon Network (Pakistan)	1
-CBS.Sports.Golazo.Network.us2	CBS Sports Golazo Network	0
-CBS.Sports.HQ.us2	CBS Sports HQ	0
-CKNOFM.ca@SD	CKNO-FM	0
+Bravo.(Pacific).us2	Bravo	0
+Business.Rockstars.distro	Business Rockstars	1
+CANTV19.us@SD	CAN TV19	0
+CANTV21.us@SD	CAN TV21	0
+CANTV27.us@SD	CAN TV27	0
+CANTV36.us@SD	CAN TV36	0
+CBNFamily.us@SD	CBN Family	0
+CBNNews.us@SD	CBN News	0
+CBS.Sports.Golazo.Network.us2	CBS Sports Golazo Network	1
+CBS.Sports.HQ.us2	CBS Sports HQ	1
+CBS.us@KBZK	CBS KBZK	0
+CBS.us@KMTVTV	CBS KMTV-TV	0
+CBS.us@KPAXTV	CBS KPAX-TV	0
+CBS.us@KRTV	CBS KRTV	0
+CBS.us@KTVQ	CBS KTVQ	0
+CBS.us@KWTVDT	CBS KWTV-DT	0
+CBS.us@KZTV	CBS KZTV	0
+CBS.us@WCBITV	CBS WCBI-TV	0
+CBS.us@WDEFTV	CBS WDEF-TV	0
+CBS.us@WTKR	CBS WTKR	0
+CBS.us@WTVRTV	CBS WTVR-TV	0
+CBSNewsBaltimore.us@SD	CBS News Baltimore	1
+CBSNewsBayArea.us@SD	CBS News Bay Area	1
+CBSNewsBoston.us@SD	CBS News Boston	1
+CBSNewsColorado.us@SD	CBS News Colorado	1
+CBSNewsDetroit.us@SD	CBS News Detroit	1
+CBSNewsLosAngeles.us@SD	CBS News Los Angeles	1
+CBSNewsMiami.us@SD	CBS News Miami	1
+CBSNewsMinnesota.us@SD	CBS News Minnesota	1
+CBSNewsNewYork.us@SD	CBS News New York	1
+CBSNewsSacramento.us@SD	CBS News Sacramento	1
+CCX1.us@SD	CCX1	0
+CFMTVChannel98.us@SD	CFM TV Channel 98	1
+CGTV.jm	CGTV	1
+CINEVAULT.Westerns.us2	Cinevault Westerns	0
+CMAC1.us@SD	CMAC 1	0
 CMAC2.us@SD	CMAC 2	0
+CMAC3.us@SD	CMAC 3	1
+CMAPChannel17.us@SD	CMAP Channel 17	1
+CMAPChannel18.us@SD	CMAP Channel 18	0
+CMAPChannel19.us@SD	CMAP Channel 19	0
+CMAPChannel20.us@SD	CMAP Channel 20	0
 CMCUSACountryMusicChannel.us@SD	CMC-USA Country Music Channel	0
 CMT.HD.us2	CMT	0
 CMTEqualPlay.us@SD	CMT Equal Play	0
-CNBC.Europe.cz	CNBC Europe	0
-CNN.HD.us2	CNN	0
+CMTV.lu	CMTV	0
+CNBC.Europe.cz	CNBC Europe	1
+CNN.HD.us2	CNN	1
 CONCERT.CHANNEL.HD.uy	Concert Channel	0
+COStv.us@SD	COStv	1
 CRIME.+.INVESTIGATION.at	Crime + Investigation (United States)	0
 CSI.us@SD	CSI	0
-CSICrimeSceneInvestigation.de@GB	CSI: Crime Scene Investigation	0
 CSIMiami.us@SD	CSI: Miami	0
 CSINY.us@SD	CSI: NY	0
-CagneyLacey.de@GB	Cagney & Lacey	0
+CSatTV.us@SD	CSat TV	0
+CTN.us@SD	CTN (United States)	0
+CTNCourtFeed.us@SD	CT-N Court Feed	1
+CTNLiveStream2.us@SD	CT-N Live Stream 2	1
+CTNTVConneticut.us@SD	CT-N TV Conneticut	1
+CTV.ae	CTV (United States)	0
+CVTVChannel192.us@SD	CVTV Channel 192	0
+CVTVChannel194.us@SD	CVTV Channel 194	0
 CaliforniaMusicChannel.us@SD	California Music Channel	0
 CampSpoopy.us@SD	Camp Spoopy	1
+Cape.Town.TV.za	Cape Town TV	1
+CapitalCityConnectionMontgomery.us@SD	Capital City Connection Montgomery	1
 CarChase.us@SD	Car Chase	0
+Cars.TV.HD.us2	Cars.TV	0
 CartoonCartoons.us@SD	Cartoon Cartoons	1
-CelebTVUK.uk@HD	Celeb TV UK	0
-ChannelU.sg@SD	Channel U	0
+CatholicFaithNetwork.us@SD	Catholic Faith Network	0
+CatholicTV.us@SD	Catholic TV	0
+CerritosTV3.us@SD	Cerritos TV3	0
+Channel10.us@SD	Channel 10 (United States)	1
+Channel18GAC.us@SD	Channel 18 GAC	1
 Charge.us@SD	Charge!	1
 Cheers.us@CA	Cheers	0
+CheersPlusFrasier.us@SD	Cheers + Frasier	0
 Choppertown.us@SD	Choppertown	0
 ChristianYouthChannelCYC.us@SD	Christian Youth Channel CYC	1
+CineRomantico.us@SD	Cine Romantico	1
+CineSony.us@SD	Cine Sony	1
 Cineaventura.us@SD	Cine aventura	0
 Cinemax.us@West	Cinemax (United States) West	1
 CinemaxClassics.us@East	Cinemax Classics	1
 CinemaxHits.us@East	Cinemax Hits	1
 Cinevault80s.us@SD	Cinevault 80s	1
 Circle.us@SD	Circle	0
+CityTV20SantaMonica.us@SD	CityTV 20 Santa Monica	1
+CityTVSanDiego.us@SD	CityTV San Diego	1
+CityTVWhittier.us@SD	CityTV Whittier	1
+CityofMonroeGovernmentChannel.us@SD	City of Monroe Government Channel	1
+CityofPompanoBeach.us@SD	City of Pompano Beach	1
 ClassicArtsShowcase.us@SD	Classic Arts Showcase	0
 ClassicMovieWesterns.us@SD	Classic Movie Westerns	1
 ClassicMoviesChannel.us@SD	Classic Movies Channel	1
-Classica.HD.be	Classica	0
+ClassicTVComedy.us@SD	Classic TV Comedy	0
+ClassicTVCrimeDrama.us@SD	Classic TV Crime Drama	0
+ClassicTVDrama.us@SD	Classic TV Drama	0
+ClassicTVFamilies.us@US	Classic TV: Families	0
+Classica.be	Classica	0
 CloudflareTV.us@SD	Cloudflare TV	0
 ClubbingTV.us@UK	Clubbing TV UK	0
-Clubland.TV.uk	Clubland TV	0
 ColdCaseFiles.us@SD	Cold Case Files	0
+Comedy.Central.HD.us2	Comedy Central (United States)	0
+Comedy.TV.HD.us2	Comedy.TV	0
+ComedyCentralAnimation.us@SD	Comedy Central Animation	0
+ComedyCentralPlutoTV.us@US	Comedy Central Pluto TV	0
 Comet.us2	Comet	0
-CoolFM989.aw@SD	Cool FM 98.9	0
+CommunityTVChannel189.us@SD	CommunityTV Channel 189	0
+ConcordTV.us@SD	Concord TV	0
+Cooking.Channel.HD.us2	Cooking Channel	0
+Cooking.Panda.us	Cooking Panda	0
 Cops.us@SD	Cops	0
+CornerstoneTV.us@SD	Cornerstone TV	0
+Court.TV.us2	Court TV	0
 Create.us2	Create WMPT	0
-Cricket.Gold.ae	Cricket Gold	0
-DAZNCombat.uk@SD	DAZN Combat	0
+Crime360.us@SD	Crime 360	0
+CrimenesImperfectos.us@SD	Crimenes Imperfectos	0
+CruzTV.us@SD	Cruz TV	1
+DCC.us@SD	DCC	1
 DCCMakingtheTeam.us@SD	DCC: Making the Team	0
-DD.Sports.in	DD Sports HD	0
-DGRadio.au@HD	DG:Radio	0
+DCCouncilHearingRoom120.us@SD	DC Council Hearing Room 120	1
 DKN.us@SD	DKN	0
-DLTV.1.th	DLTV 1	0
-DLTV.10.th	DLTV 10	0
-DLTV.11.th	DLTV 11	0
-DLTV.12.th	DLTV 12	0
-DLTV.13.th	DLTV 13	0
-DLTV.14.th	DLTV 14	0
-DLTV.15.th	DLTV 15	0
-DLTV.2.th	DLTV 2	0
-DLTV.3.th	DLTV 3	0
-DLTV.4.th	DLTV 4	0
-DLTV.5.th	DLTV 5	0
-DLTV.6.th	DLTV 6	0
-DLTV.7.th	DLTV 7	0
-DLTV.8.th	DLTV 8	0
-DLTV.9.th	DLTV 9	0
 DUST.us@SD	DUST	1
-DanceHits80.ru@SD	DanceHits80	0
-DanceTVAlgorhythm.ee@SD	DanceTV Algorhythm	0
-DanceTVDeepHouseDistrict.ee@SD	DanceTV Deep House District	0
-DanceTVHouseFloor.ee@SD	DanceTV House Floor	0
-DanceTVTechnoWarehouse.ee@SD	DanceTV Techno Warehouse	0
+DangerTV.us2	Danger TV	0
+Dateline247.us@SD	Dateline 24/7	0
 DatingDisasters.us@SD	Dating Disasters	0
-Deluxe.Dance.de	Deluxe Dance	0
-Deluxe.Rap.de	Deluxe Rap	0
+Daystar.TV.distro	Daystar TV	0
+DaystarTV.us@WSLFLD	Daystar TV WSLF-LD	0
+Denver8TV.us@SD	Denver 8 TV	1
+DerryTV17.us@SD	DerryTV 17	1
 DerryTV23.us@SD	DerryTV 23	0
+Destination.America.HD.us2	Destination America	0
+DetroitChannel10.us@SD	Detroit Channel 10	1
+DetroitChannel21.us@SD	Detroit Channel 21	0
 DetroitChannel22.us@SD	Detroit Channel 22	0
+DetroitChannel68.us@SD	Detroit Channel 68	0
 Discovery.Channel.HD.us2	Discovery Channel (United States)	0
 DiscoveryChannelMiddleEastAfrica.us@SD	Discovery Channel Middle East & Africa	0
-DiscoveryChannelSoutheastAsia.sg@SD	Discovery Channel Southeast Asia	0
+DiscoveryTurbo.au	Discovery Turbo (United States)	0
 Disney.Channel.(Pacific).us2	Disney Channel (United States)	1
-Diva.ro	Diva	0
+Disney.XD.HD.us2	Disney XD (United States)	1
+DistrictofColumbiaNetwork.us@SD	District of Columbia Network	1
+DiyaTV.us@SD	Diya TV	0
 DocMartin.us@CA	Doc Martin	0
 DoctorWhoClassic.us@US	Doctor Who Classic	0
 DogtheBountyHunter.us@UK	Dog the Bounty Hunter UK	0
 DoveChannel.us@SD	Dove Channel	0
-DraftKings.Network.us2	DraftKings Network	0
+DrGeneScott.us@SD	Dr. Gene Scott	0
+DraftKings.Network.us2	DraftKings Network	1
+DryBarComedyPlus.us@SD	Dry Bar Comedy+	0
+DuckHuntingTV.us@SD	Duck Hunting TV	0
+Dungeon.TV.distro	Dungeon TV	0
 Dynasty.us@SD	Dynasty	0
 E.us@East	E! East	0
-EBS.English.kr	EBS English	0
-EBSPlus2.kr@SD	EBS Plus 2	0
-ESPN.HD.us2	ESPN (United States) HD	0
-ESPN2.HD.us2	ESPN 2 HD	0
-ESPN8.The.Ocho.us2	ESPN8: The Ocho	0
-ESPNU.HD.us2	ESPNU HD	0
+ESPN.HD.us2	ESPN (United States) HD	1
+ESPN2.HD.us2	ESPN 2 HD	1
+ESPN8.The.Ocho.us2	ESPN8: The Ocho	1
+ESPNU.HD.us2	ESPNU HD	1
 ESTV.us@SD	ES.TV	0
 EbonyTVbyLionsgate.us@SD	Ebony TV by Lionsgate	1
-Eleven.Sports.1.pl	Eleven Sports 1	0
-Eleven.Sports.2.HD.pl	Eleven Sports 2	0
-Eleven.Sports.3.pl	Eleven Sports 3	0
-Eleven.Sports.4.HD.pl	Eleven Sports 4	0
-English.Club.TV.ch	English Club TV	0
-EntertainmentTonight.us@SD	Entertainment Tonight	0
-Eurosport.1..fr	Eurosport 1 UK	0
-Eurosport.2.fr	Eurosport 2 UK	0
-EurovisionSport.uk@Europe	Eurovision Sport	0
-FIFAPlus.uk@UnitedStates	FIFA+ United States	0
-FIFAPlusWomen.uk@English	FIFA+ Women	0
-FORTTV.ug@SD	FORT TV	0
-Fame95FM.jm@SD	Fame95 FM	0
+ElevationChurchNetwork.us@HD	Elevation Church Network	0
+EntertainmentTonight.us@SD	Entertainment Tonight	1
+EntrepreneurTV.us@SD	EntrepreneurTV	1
+ExtremaTV.us@SD	Extrema TV (United States)	0
+FCPublicMedia.us@SD	FC Public Media	0
+FINTECHTV.us@HD	FINTECH.TV	1
+FNX.us@KVCRDT	FNX KVCR-DT	0
+FOX.SOUL.us2	Fox Soul	0
+FXX.HD.(Pacific).us2	FXX	0
+FYI.us@East	FYI	0
+FailArmy.us	FailArmy	0
+FairgroundAICreatorTV.us@SD	Fairground AI Creator TV	0
+FaithTV.us@SD	Faith TV	0
 FamilyTies.us@SD	Family Ties	0
-Fast&Funbox.HD.cz	Fast&FunBox	0
+FashionFinds.us@SD	Fashion Finds	0
+FastTV.us@SD	Fast TV	0
 FeelGoodDrama.us@SD	Feel Good Drama	0
-FightBox.be	FightBox HD	0
 FlicksofFury.us@SD	Flicks of Fury	1
-FloHockey.us@HD	FloHockey	0
-FloRacing.us@HD	FloRacing	0
-Formula1AntenaPlay.ro@SD	Formula 1 AntenaPlay	0
-Fox.Business.HD.us2	Fox Business	0
-Fox.Deportes.HD.us2	Fox Deportes	0
-Fox.News.Channel.HD.us2	Fox News	0
-FoxSports1.us@HD	Fox Sports 1	0
-FoxSportsNews.au	Fox Sports News	0
+FloHockey.us@HD	FloHockey	1
+FloRacing.us@HD	FloRacing	1
+FlowersTVUSA.us@SD	Flowers TV USA	0
+Food.Network.HD.us2	Food Network (United States)	0
+Fox.Business.HD.us2	Fox Business	1
+Fox.Deportes.HD.us2	Fox Deportes	1
+Fox.News.Channel.HD.us2	Fox News	1
+Fox.News.Radio.us	Fox News Radio	1
+Fox.Weather.us	Fox Weather WOFL	1
+Fox.us@KBSI	Fox (United States) KBSI	0
+Fox.us@KCPQ	Fox (United States) KCPQ	0
+Fox.us@KDFW	Fox (United States) KDFW	0
+Fox.us@KRIV	Fox (United States) KRIV	0
+Fox.us@KSAZTV	Fox (United States) KSAZ-TV	0
+Fox.us@KSTU	Fox (United States) KSTU	0
+Fox.us@KTBC	Fox (United States) KTBC	0
+Fox.us@KTTV	Fox (United States) KTTV	0
+Fox.us@WAGATV	Fox (United States) WAGA-TV	0
+Fox.us@WFTXTV	Fox (United States) WFTX-TV	0
+Fox.us@WFXT	Fox (United States) WFXT	0
+Fox.us@WHBQTV	Fox (United States) WHBQ-TV	0
+Fox.us@WITI	Fox (United States) WITI	0
+Fox.us@WJBK	Fox (United States) WJBK	0
+Fox.us@WNYW	Fox (United States) WNYW	0
+Fox.us@WTTG	Fox (United States) WTTG	0
+Fox.us@WTVT	Fox (United States) WTVT	0
+Fox.us@WTXFTV	Fox (United States) WTXF-TV	0
+Fox.us@WXMI	Fox (United States) WXMI	0
+Fox.us@WXXVTV	Fox (United States) WXXV-TV	0
+FoxSports1.us@HD	Fox Sports 1	1
 Frasier.us@CA	Frasier	0
+Free.Speech.TV.us2	Free Speech TV	1
+FreeStuff.us@SD	Free Stuff	1
 Freeform.HD.us2	Freeform	0
 FrightFlix.us@SD	FrightFlix	1
-Fuel.TV.HD.pt	FUEL TV AU	0
+Fun.Roads.us2	Fun Roads	0
+FunnyAF.us@SD	Funny AF	0
 Fuse.HD.us2	Fuse	0
+GCNAmerica.us@SD	GCN America	0
 GalxyTV.us@SD	Galxy TV	0
 Game.Show.Network.HD.us2	Game Show Network	0
-GamePlus.ca@SD	Game+	0
-Gametoon.nl@SD	Gametoon	1
 GarfieldandFriends.us@US	Garfield and Friends	1
-GeordieShore.de@GB	Geordie Shore (Germany) GB	0
+GemShoppingNetwork.us@SD	Gem Shopping Network	0
+GenesisScienceNetwork.us@SD	Genesis Science Network	0
 GhostDimension.us@UK	Ghost Dimension	0
-Giallo.ch	Giallo	0
 GiggleMug.us@SD	Giggle Mug	1
+GirlfriendsFilms.us@SD	Girlfriends Films	1
+GlobalFashionChannel.us@SD	Global Fashion Channel	0
 GlobalWorldTV.us@SD	GlobalWorldTV	0
-GolazoNetwork.us@SD	Golazo Network	0
-Golf.Channel.HD.us2	Golf Channel (United States)	0
+GodsLearningChannel.us@KPCBDT	God's Learning Channel KPCB-DT	0
+GolazoNetwork.us@SD	Golazo Network	1
+Golf.Channel.HD.us2	Golf Channel (United States)	1
+GoodLife45.us@SD	GoodLife 45	0
+GordonRamsaysHellsKitchen.us@SD	Gordon Ramsay's Hell's Kitchen	0
+GospelTruthTV.us@SD	Gospel Truth TV	0
+GovernmentTV16.us@SD	Government TV 16	1
 GravitasMovies.us@SD	Gravitas Movies	1
 Great.Entertainment.Television.us2	Great Entertainment Television	0
+GreensboroTV.us@SD	Greensboro TV	1
 Gunsmoke.us@SD	Gunsmoke	0
-HBCUGO.SPORTS.us2	HBCU-GO Sports	0
+HBCUGO.SPORTS.us2	HBCU-GO Sports	1
 HCTVEducationalAccessChannel.us@SD	HCTV Educational Access Channel	0
-HM.TV.in	HMTV (Nigeria)	0
+HCTVGovernmentChannel.us@SD	HCTV Government Channel	1
+HCTVPublicAccessChannel.us@SD	HCTV Public Access Channel	0
+HLN.HD.us2	HLN	1
+HSN.us@East	HSN	0
+HSN.us@West	HSN West	0
+HSN2.us2	HSN2	0
 HallmarkMoviesMore.us@SD	Hallmark Movies & More	1
 HallmarkMystery.us@East	Hallmark Mystery	1
-Happy.Radio.TV.[UA-UA].ua	Happy Radio TV	0
 HappyDays.us@CA	Happy Days CA	0
 HappyDays.us@SD	Happy Days	0
 HappyKids.us@SD	HappyKids	1
-HauntTV.au	HauntTV	0
-HauntTV.ca@CA	HauntTV CA	0
-HeartRadioAruba.aw@SD	Heart Radio Aruba	0
 Heartland.us@Web	Heartland Web	0
-Hi.Dost!.in	Hi Dost!	0
+HillsboroughTV.us@SD	Hillsborough TV	1
+HisGloryTV.us@SD	His Glory TV	0
+HogansHeroes.us@SD	Hogan's Heroes	0
+HomebaseTV.za@SD	Homebase TV	1
 HomesUnderHammer.us@UK	Homes Under Hammer	0
-HopeChannelPROYECTOJA.cr@SD	Hope Channel PROYECTO JA	0
+HopeChannelInterAmericaEnglish.us@SD	Hope Channel Inter-America English	0
+HumorMill.us@SD	Humor Mill	0
+Hungry.us@SD	Hungry	0
 IFC.us@East	IFC	1
+ILoveLucy.us@SD	I Love Lucy	0
 INSP.HD.us2	INSP	0
+ION.Mystery.us2	ION Mystery	0
 Impact.Network.us2	Impact Network	0
-InTrouble.nl@SD	InTrouble	0
-InWonder.au	InWonder	0
+InkMaster.us@SD	Ink Master	0
 InsideCrime.us@UK	Inside Crime	0
+IntheKitchen.us@SD	In the Kitchen	0
 Investiga.us@US	Investiga US	0
-IslandLuckTV.bs@SD	Island Luck TV	0
-IuniorTV.it@SD	Iunior TV	1
+ItIsWrittenTV.us@SD	It Is Written TV	0
+ItsSupernaturalNetwork.us@SD	It's Supernatural! Network	0
 JAG.us@CA	JAG	0
 JerseyShore.us@SD	Jersey Shore	0
-JooMusic.pk@SD	JooMusic	0
+JewelryTV.us@SD	Jewelry TV	0
+JewelryTV2.us@SD	Jewelry TV 2	0
+JewishLifeTelevision.us@SD	Jewish Life Television	0
+JoelOsteenNetwork.us@HD	Joel Osteen Network	0
+Journy.distro	Journy	0
 Judge.Nosey.us	Judge Nosey	0
+Just.For.Laughs.Gags.us	Just for Laughs Gags	0
 JusticeCentralTV.us@SD	Justice Central.TV	0
-KC2.rw@SD	KC2	0
-KCM.sg@India	KCM India	1
+KBSV231.us@SD	KBSV 23.1	0
 KContentbyCJENM.us@SD	K-Content by CJ ENM	0
-KIX.id	KIX	0
+KIIOLD101.us@HD	KIIO-LD 10.1	0
+KIIOLD104.us@SD	KIIO-LD 10.4	0
 KMCTTV391.us@HD	KMCT-TV 39.1	0
+KNOVCD411.us@HD	KNOV-CD 41.1	0
+KNXVTV611.us@HD	KNXV-TV 61.1	0
+KOCTChannel18.us@SD	KOCT Channel 18	0
 KOCTChannel19.us@SD	KOCT Channel 19	0
-KTVSport.kw@SD	KTV Sport	0
+KPVMLD251.us@HD	KPVM-LD 25.1	0
+KSCE381.us@HD	KSCE 38.1	0
+KSCE383.us@HD	KSCE 38.3	0
+KTOO360TV.us@KTOOTV	KTOO 360TV KTOO-TV	0
+KVTNDT251.us@HD	KVTN-DT 25.1	0
 Kartoon.Channel.us2	Kartoon Channel!	1
+KentuckyEducationalTelevision.us@WKMJTV	Kentucky Educational Television WKMJ-TV	0
+KentuckyEducationalTelevision.us@WKPCTV	Kentucky Educational Television WKPC-TV	0
+KernCountyTV.us@SD	Kern County TV	1
 KidsFlix.us@SD	KidsFlix	1
-KnowledgeNetwork.ca@SD	Knowledge Network	1
 LA36.us@SD	LA36	0
+LGTV.us@SD	LGTV	1
 LIVExLIVE.us@SD	LIVExLIVE	0
-LacrosseTV.us@SD	Lacrosse TV	0
+LLBNHisWord.us@SD	LLBN His Word	0
+LN24SA.za@SD	LN24SA	1
+LacrosseTV.us@SD	Lacrosse TV	1
+LakeHavasuCity4.us@SD	Lake Havasu City 4	1
 LegoChannel.us@SD	Lego Channel	1
 LeominsterTVEducational.us@SD	Leominster TV Educational	0
-Live99FM.bq@SD	Live99FM	0
+LeominsterTVGovernment.us@SD	Leominster TV Government	1
+LeominsterTVPublic.us@SD	Leominster TV Public	0
+LexTV.us@SD	Lex TV	1
+LifetimeMovies.us@East	Lifetime Movies	1
 LiveMusic.us@SD	Live Music	0
+LiveNOWfromFOX.us@SD	LiveNOW from FOX	1
+Localish.us@SD	Localish	0
 LogoPlutoTV.us@SD	Logo Pluto TV	0
+LogosTVEnglish.us@SD	Logos TV English	0
 LoveHipHop.us@SD	Love & Hip Hop	0
+LoveworldSAT.ng@SD	LoveworldSAT	1
+LuckyDog.us@SD	Lucky Dog	0
 MBC.America.us2	MBC America	0
-MBC.FM.ae	MBC FM	0
+MBC1USA.us@SD	MBC 1 USA	0
 MBC3USA.us@SD	MBC 3 USA	1
-MBCLoud.sa@SD	MBC Loud	0
-MCITelevision.co@SD	MCI Television	1
 MCPSSTV.us@SD	MCPSS TV	0
-MHZ.ca@SD	MHZ	0
-MLB.us@SD	MLB	0
-MMATVcom.ru@SD	MMA-TV.com	0
+MLB.us@SD	MLB	1
+MNT.us@WFLD	MNT WFLD	0
+MNT.us@WOIO	MNT WOIO	0
+MRVTVChannel44.us@SD	MRVTV Channel 44	0
+MRVTVChannel45.us@SD	MRVTV Channel 45	0
 MTV.Classic.us2	MTV Classic CA	0
-MTV.Global.lv	MTV Global	0
-MTV.HD.in	MTV (India) International	0
 MTV.at	MTV (United States)	0
 MTVBiggestPop.us@CA	MTV Biggest Pop CA	0
 MTVBiggestPop.us@US	MTV Biggest Pop	0
@@ -329,73 +549,117 @@ MTVReality.us@CA	MTV Reality CA	0
 MTVRidiculousness.us@CA	MTV Ridiculousness CA	0
 MTVSpankinNew.us@CA	MTV Spankin' New CA	0
 MTVSpankinNew.us@US	MTV Spankin' New	0
-MUTV.HD.uk	MUTV	0
 MadeInHollywood.us@SD	Made In Hollywood	1
-Marquee.Sports.Network.HD.us2	Marquee Sports Network	0
+MariaVisionUSA.us@SD	Maria Vision USA	0
+Marquee.Sports.Network.HD.us2	Marquee Sports Network	1
 MarriedwithChildren.us@UK	Married with Children	0
 Masadrenalina.us@SD	Mas adrenalina	0
-MasterChefsAcademyTV.uk@HD	Master Chefs Academy TV	0
 Matlock.us@CA	Matlock CA	0
 Matlock.us@SD	Matlock	0
 MaverickBlackCinema.us@SD	Maverick Black Cinema	1
 MeTV.Toons.us2	MeTV Toons	1
-MediBizTV.in@SD	MediBizTV	0
-MemoriasTVClassic.co@SD	Memorias TV Classic	0
+MediBizTV.in@SD	MediBizTV	1
+MegaExtrenoHD.us@HD	Mega Extreno HD	1
 MeritStreet.us@SD	Merit Street	0
+MidpenMediaCenterChannel26.us@SD	Midpen Media Center Channel 26	0
 MidpenMediaCenterChannel28.us@SD	Midpen Media Center Channel 28	0
+MidpenMediaCenterChannel29.us@SD	Midpen Media Center Channel 29	1
+MidpenMediaCenterChannel30.us@SD	Midpen Media Center Channel 30	0
+MidpenMediaCenterChannel75.us@SD	Midpen Media Center Channel 75	0
+MilitaryHistory.us@SD	Military History	0
 MissionImpossible.us@CA	Mission Impossible CA	0
 MissionImpossible.us@SD	Mission Impossible	0
 MonroeCommunityMediaEducationChannel.us@SD	Monroe Community Media Education Channel	0
-MoonbugKids.uk@SD	Moonbug Kids	1
-MoreTVCrime.de@GB	More TV Crime	0
+MonroeCommunityMediaPublicAccessChannel.us@SD	Monroe Community Media Public Access Channel	0
+MonroeCountyTV.us@SD	Monroe County TV	1
+MontgomeryChannel.us@SD	Montgomery Channel	0
 MoreTVDrama.us@SD	More TV Drama	0
+MoreTVSitcoms.us@SD	More TV Sitcoms	0
 MoreTrueCrime.us@SD	More True Crime	0
 MovieSphere.us@UK	MovieSphere UK	1
 MovieSphere.us@US	MovieSphere	1
 MovieSphereGold.us@WFXT	MovieSphere Gold WFXT	1
-MpiraTV.mw@SD	Mpira TV	0
-Music.Box.(HD).vn	Music Box SD	0
-Music.Box.Classic.cz	Music Box Classic	0
-Music.Box.Dance.cz	Music Box Dance	0
-Music.Box.Hits.cz	Music Box Hits	0
-Music.Box.Sexy.cz	Music Box Sexy	0
-MyTimeMovieNetwork.uk@SD	MyTime Movie Network (United Kingdom)	1
+Movies!.us2	Movies! KPVM-LD	1
+MuslimNetworkTV.us@SD	Muslim Network TV	0
+MyDestinationTV.us@SD	MyDestination.TV	0
 MyTimeMovieNetworkEast.us@SD	MyTime Movie Network East	1
+MysteryScienceTheater3000.us@SD	Mystery Science Theater 3000	0
 MysteryTV.us@UK	Mystery TV	0
 MİNİKA.GO.tr	Minika Go	1
-NBA.TV.HD.us2	NBA TV	0
-NBC.Sports.Now.us2	NBC Sports NOW	0
+NBA.TV.HD.us2	NBA TV	1
+NBC.Comedy.Vault.us2	NBC Comedy Vault	0
+NBC.NEWS.NOW.us	NBC News NOW	1
+NBC.Sports.Now.us2	NBC Sports NOW	1
+NBC.us@KJRHTV	NBC KJRH-TV	0
+NBC.us@KNTV	NBC KNTV	0
+NBC.us@KOAATV	NBC KOAA-TV	0
+NBC.us@KRISTV	NBC KRIS-TV	0
+NBC.us@KSBY	NBC KSBY	0
+NBC.us@KSHBTV	NBC KSHB-TV	0
+NBC.us@KTVHDT	NBC KTVH-DT	0
+NBC.us@KXASTV	NBC KXAS-TV	0
+NBC.us@WBTSCD	NBC WBTS-CD	0
+NBC.us@WGBATV	NBC WGBA-TV	0
+NBC.us@WHECTV	NBC WHEC-TV	0
+NBC.us@WJAR	NBC WJAR	0
+NBC.us@WMAQTV	NBC WMAQ-TV	0
+NBC.us@WMGTTV	NBC WMGT-TV	0
+NBC.us@WNYT	NBC WNYT	0
+NBC.us@WPTVTV	NBC WPTV-TV	0
+NBC.us@WTMJTV	NBC WTMJ-TV	0
+NBC.us@WTVJ	NBC WTVJ	0
+NBC.us@WVIT	NBC WVIT	0
 NBCLX.us@SD	NBCLX	0
 NBCLXHome.us@HD	NBC LX Home	0
 NCIS.us@CA	NCIS CA	0
 NCISLosAngeles.us@CA	NCIS: Los Angeles	0
-NFL.Network.HD.us2	NFL Network	0
-NHK.World.Premium.es	NHK World Premium	0
-NHL.Network.HD.us2	NHL Network	0
-NHLAntenaPlay.ro@SD	NHL AntenaPlay	0
-NHRA.TV.us	NHRA TV	0
-NICKTOONS.at	NickToons	1
+NCTV79.us@SD	NCTV79	0
+NFL.Network.HD.us2	NFL Network	1
+NHL.Network.HD.us2	NHL Network	1
+NHRA.TV.us	NHRA TV	1
 NOST.us@SD	NOST	1
-NOW.90s00s.uk	Now 90s00s	0
+NRB.TV.us2	NRBTV	0
+NTDTV.us@East	NTD TV	0
+NTDTV.us@West	NTD TV West	0
+NTDTVEnglish.us@USA	NTD TV English	1
+Naruto.us@US	Naruto	1
 NashuaETV.us@SD	Nashua ETV	0
 Nashville.us@CA	Nashville CA	0
 NatickEducationChannel.us@SD	Natick Education Channel	0
-Nautical.Channel.HD.be	Nautical Channel	0
-NewsStream.us@SD	News Stream (Roku)	0
-NickComedyCentralPlus1.de@SD	Nick/Comedy Central +1	1
-NickJrClub.au@AU	Nick Jr Club	1
-NickToons90s.au@AU	NickToons 90s	1
-NickelodeonArabia.ae@SD	Nickelodeon Arabia	1
+NatickGovernmentChannel.us@SD	Natick Government Channel	1
+NatickPublicAccessChannel.us@SD	Natick Public Access Channel	0
+News.12.Bronx.us2	News12 Bronx	1
+News.12.Brooklyn.us2	News12 Brooklyn	1
+News.12.Connecticut.us2	News12+ Connecticut	1
+News.12.Hudson.Valley.us2	News12 Hudson Valley	1
+News.12.Long.Island.us2	News12 Long Island	1
+News.12.New.Jersey.us2	News12 New Jersey	1
+News.12.Westchester.us2	News12 Westchester	1
+News12Conneticut.us@SD	News12 Conneticut	1
+NewsStream.us@SD	News Stream (Roku)	1
+Newsmax.TV.HD.us2	Newsmax TV	1
+Newsmax2.us@KPVMLD	Newsmax 2 KPVM-LD	1
+NewsoftheWorld.us@USA	News of the World USA	1
 Nicktoons.us2	Nicktoons (United States)	1
 NinjaKidzTV.us@SD	Ninja Kidz TV	1
+NorCastWeather.us@HD	NorCast Weather	1
 Nosey.us2	Nosey UK	0
-Now.Rock.uk	NOW Rock	0
+NuViewTV.za@SD	NuView TV	1
+OAN.Plus.us	OAN Plus	1
+OWN.us@East	OWN	0
+Olelo49.us@SD	Olelo 49	1
+Olelo53.us@SD	Olelo 53	0
+Olelo54.us@SD	Olelo 54	1
 Olelo55.us@SD	Olelo 55	0
-OmanSportsTV.om@SD	Oman Sports TV	0
+One.America.News.Network.HD.us2	One America News Network	1
+OntarioPublicAccessChannel.us@SD	Ontario Public Access Channel	0
+OrangeGovernmentAccessTV.us@SD	Orange Government Access TV	1
+Outdoor.Channel.HD.us2	Outdoor Channel HD	0
+OutdoorAmerica.us@SD	Outdoor America	0
 OuterSphere.us@SD	OuterSphere	1
 Outlaw.us@WGGSTV	Outlaw WGGS-TV	0
-PBRRidePass.us@SD	PBR RidePass	0
-PBS.America.uk	PBS America	0
+OutsideTV.us@SD	Outside TV	0
+PBRRidePass.us@SD	PBR RidePass	1
 PBS.us@WJXT	PBS WJXT	0
 PBSKids.us@SD	PBS Kids	1
 PBSKidsAlaska.us@SD	PBS Kids Alaska	1
@@ -403,44 +667,51 @@ PBSKidsEasternCentral.us@SD	PBS Kids Eastern/Central	1
 PBSKidsHawaii.us@SD	PBS Kids Hawaii	1
 PBSKidsMountain.us@SD	PBS Kids Mountain	1
 PBSKidsPacific.us@SD	PBS Kids Pacific	1
-POPWorldTV.es@SD	POP World TV	0
-PamirTV.ca@SD	Pamir TV	0
+PCTChannel26.us@SD	PCT Channel 26	0
+PCTChannel27.us@SD	PCT Channel 27	0
+PCTV26.us@SD	PCTV 26	1
+PCTV28.us@SD	PCTV 28	0
+PHLgovTV.us@SD	PHLgovTV	1
+PHXTV.us@SD	PHXTV	1
+PalmBeachesTV.us@SD	Palm Beaches TV	0
 ParamountMovieChannel.us@SD	Paramount Movie Channel	1
 ParamountNetwork.us@East	Paramount Network (United States)	1
 ParamountPlusPicks.us@SD	Paramount+ Picks	1
 ParanormalState.us@UK	Paranormal State	0
-Party.Mix.HD.ro	Party Mix HD	0
 People.are.Awesome.us	People Are Awesome	0
 PerryMason.us@CA	Perry Mason CA	0
 PerryMason.us@SD	Perry Mason	0
 Pets.TV.HD.us2	Pets.TV	0
-Pickleball.Now.in	Pickleball Now	0
+PhillyCAM.us@SD	PhillyCAM	0
+PixLTV.us@SD	PixL TV	0
+Placid.us@EastHD	Placid	1
 PleasantProgramming.us@HD	Pleasant Programming	0
 PlutoClassicMovieWesterns.us@CA	Pluto Classic Movie Westerns	1
 PlutoTVAction.us@US	Pluto TV Action	1
 PlutoTVAdventure.us@CA	Pluto TV Adventure CA	0
 PlutoTVAdventure.us@US	Pluto TV Adventure	0
-PlutoTVAmericanTrueCrime.de@GB	Pluto TV American True Crime	0
+PlutoTVAnime.us@US	Pluto TV Anime	1
+PlutoTVAnimeMovies.us@SD	Pluto TV Anime Movies	1
+PlutoTVCars.us@SD	Pluto TV Cars	0
+PlutoTVComedy.us@US	Pluto TV Comedy	0
 PlutoTVComedyMovies.us@CA	Pluto TV Comedy Movies	1
-PlutoTVCompetition.us@SD	Pluto TV Competition	0
-PlutoTVCrime.de@GB	Pluto TV Crime GB	0
+PlutoTVCompetition.us@SD	Pluto TV Competition	1
+PlutoTVCrimeDrama.us@SD	Pluto TV Crime Drama	1
 PlutoTVCrimeMovies.us@SD	Pluto TV Crime Movies	1
 PlutoTVCultFilms.us@US	Pluto TV Cult Films (United States)	1
 PlutoTVDrama.us@US	Pluto TV Drama	1
 PlutoTVFBI.us@CA	Pluto TV FBI	0
-PlutoTVFamilyMovieClub.de@GB	Pluto TV Family Movie Club	1
 PlutoTVFantastic.us@SD	Pluto TV Fantastic	0
-PlutoTVFantasyHorror.de@GB	Pluto TV Fantasy & Horror	1
 PlutoTVFranchiseFavorites.us@SD	Pluto TV Franchise Favorites	1
 PlutoTVGameShows.us@SD	Pluto TV Game Shows	0
+PlutoTVHistory.us@US	Pluto TV History	0
 PlutoTVHometownDrama.us@SD	Pluto TV Hometown Drama	0
 PlutoTVHorror.us@CA	Pluto TV Horror CA	1
 PlutoTVHorror.us@US	Pluto TV Horror	1
 PlutoTVIcons.us@SD	Pluto TV Icons	1
-PlutoTVInvestigation.de@GB	Pluto TV Investigation	0
 PlutoTVLives.us@US	Pluto TV Lives	0
 PlutoTVMilitary.us@SD	Pluto TV Military	0
-PlutoTVMovies.de@GB	Pluto TV Movies GB	1
+PlutoTVParanormal.us@US	Pluto TV Paranormal	0
 PlutoTVReaction.us@SD	Pluto TV Reaction	1
 PlutoTVReality.us@CA	Pluto TV Reality CA	0
 PlutoTVReality.us@US	Pluto TV Reality	0
@@ -449,41 +720,55 @@ PlutoTVRomance.us@US	Pluto TV Romance	1
 PlutoTVSanctuary.us@SD	Pluto TV Sanctuary	0
 PlutoTVSciFi.us@CA	Pluto TV Sci-Fi CA	1
 PlutoTVSciFi.us@US	Pluto TV Sci-Fi	1
-PlutoTVScifiSeries.de@GB	Pluto TV Sci-fi Series	0
-PlutoTVSitcoms.de@GB	Pluto TV Sitcoms GB	0
-PlutoTVSnooker900.us@CA	Pluto TV Snooker 900 (United States)	0
+PlutoTVScience.us@US	Pluto TV Science	0
+PlutoTVSnooker900.us@CA	Pluto TV Snooker 900 (United States)	1
 PlutoTVSpotlight.us@SD	Pluto TV Spotlight	1
 PlutoTVStaffPicks.us@SD	Pluto TV Staff Picks	1
 PlutoTVStorageWars.us@SD	Pluto TV Storage Wars	0
+PlutoTVTerror.us@SD	Pluto TV Terror	1
 PlutoTVTheTwilightZone.us@SD	Pluto TV The Twilight Zone	0
 PlutoTVThrillers.us@US	Pluto TV Thrillers	1
-PlutoTVToughJobs.de@GB	Pluto TV Tough Jobs	0
 PlutoTVTrendingNow.us@SD	Pluto TV Trending Now	1
 PlutoTVTrueCrime.us@CA	Pluto TV True Crime CA	0
 PlutoTVTrueCrime.us@US	Pluto TV True Crime	0
 PlutoTVWesterns.us@US	Pluto TV Westerns	1
 PlutoTVWipeout.us@SD	Pluto TV Wipeout	0
+PoconoTelevisionNetwork.us@HD	Pocono Television Network	0
 Positiv.TV.us2	Positiv TV	0
-Power1017FM.aw@SD	Power 101.7 FM	0
-Public.TV.in	Public 4K TV HD	0
-QwestTVJazzBeyond.fr@SD	Qwest TV Jazz & Beyond	0
-RTNBDivertissement.bi@SD	RTNB Divertissement	0
-RadioFxNet.ro@HD	Radio Fx Net	0
-Rally.TV.de	Rally TV	0
+PowerNationTV.us@SD	PowerNation TV	0
+Pursuit.Channel.us2	Pursuit Channel	0
+QVC.HD.us2	QVC (United States)	0
+QVC2.us2	QVC2	0
+QVC3.us2	QVC3	0
+RCTV.us@SD	RCTV (United States)	0
+RCTV3.us@SD	RCTV3	0
+ROVTV.za@SD	ROV TV	1
+RTNChicago.us@SD	RTN Chicago	0
+RVTVCivic.us@SD	RVTV Civic	0
+RVTVGrantsPass.us@SD	RVTV Grants Pass	0
+RVTVPrime.us@SD	RVTV Prime	0
+RVTVVoices.us@SD	RVTV Voices	0
+RainbowRuby.us@SD	Rainbow Ruby	0
+Rally.TV.de	Rally TV	1
 Rawhide.us@CA	Rawhide CA	1
 Rawhide.us@SD	Rawhide	1
-RealMadridTVEnglish.es@SD	Real Madrid TV English	0
-Red.Bull.TV.cz	Red Bull TV SD	0
+Real.Americas.Voice.us2	Real America's Voice KPVM-LD	0
+RealLifeNetwork.us@HD	Real Life Network	0
+Recipe.TV.HD.us2	Recipe.TV	0
 RedApple21.us@SD	Red Apple 21	0
-RedBullTV.at@AU	Red Bull TV AU	0
-RedBullTV.at@UK	Red Bull TV UK	0
-RedBullTV.at@US	Red Bull TV US	0
-Right.Now.TV.us2	Right Now TV	0
+Reelz.us@SD	Reelz	0
+ReutersTV.us@SD	Reuters TV	1
+RevandRoll.us@SD	Rev and Roll	0
+Revolt.HD.us2	Revolt	0
+Revry.distro	Revry	0
+RevryQueer.us@SD	Revry Queer	0
+Ridiculousness.us@SD	Ridiculousness	0
+RiffTrax.us@US	RiffTrax	0
+Right.Now.TV.us2	Right Now TV	1
 Roar.us@KCWX	Roar KCWX	0
 Roar.us@KOKITV	Roar KOKI-TV	0
 Roar.us@SD	Roar	0
 Roar.us@WTVF	Roar WTVF	0
-RomanticFM.ro@SD	Romantic FM	0
 Runtime.us@SD	Runtime	1
 RyanandFriends.us@SD	Ryan and Friends	1
 SABC.1.HD.za	SABC 1	1
@@ -491,111 +776,136 @@ SABC.2.HD.za	SABC 2	1
 SABC.3.HD.za	SABC 3	1
 SABC.News.za	SABC News	1
 SABCLehae.za@SD	SABC Lehae	1
+SBNTV.us@SD	SBN TV	0
+SCCurrents.us@SD	SC Currents	1
+SCVTV.us@SD	SCVTV	0
+SEC.Network.HD.us2	SEC Network	0
+SFGovTV.us@SD	SFGovTV	1
+SFGovTV2.us@SD	SFGovTV2	0
+SLOCountyChannel21.us@SD	SLO County Channel 21	0
+SMCTVChannel23.us@SD	SMCTV Channel 23	1
 SMCTVChannel24.us@SD	SMCTV Channel 24	0
+SMCTVChannel25.us@SD	SMCTV Channel 25	0
+SPTV.us@SD	SPTV	1
 SYFY.us@East	SYFY	1
+Salem.News.Channel.us2	Salem News Channel	1
 ScaresbyShudder.us@SD	Scares by Shudder	1
-ScorchTV.tt@SD	Scorch TV	0
-SetantaSportsPlusGeorgia.ge@SD	Setanta Sports+ Georgia	0
+Schwab.Network.distro	Schwab Network	1
+ScientologyNetwork.us@KSCNTV	Scientology Network KSCN-TV	0
+ScientologyNetwork.us@SD	Scientology Network	0
+ScientologyNetwork.us@WFTTTV	Scientology Network WFTT-TV	0
+ScottsdaleChannel11.us@SD	Scottsdale Channel 11	0
+ScreenDreams.us@SD	Screen Dreams	0
+Scripps.News.us2	Scripps News	1
+Shop.LC.us2	Shop LC	0
+ShoutFactoryTV.us@SD	Shout! Factory TV	0
 Showtime.Familyzone.HD.us2	Showtime Family Zone	0
+SitcomLegends.us@SD	Sitcom Legends	0
+SketchyAF.us@SD	Sketchy AF	0
 SkwadPlay.us@SD	Skwad Play	1
-Sky.News.HD.uk	Sky News	0
-Sky.Sports.News.HD.ie	Sky Sports News (Ireland)	0
-SkyRacing1.au	Sky Racing 1	0
-Slopes.TV.distro	Slopes TV	0
-SmartRadio.ro@SD	Smart Radio	0
-SmashRadioTT.tt@HD	Smash Radio TT	0
+Sky.News.HD.uk	Sky News	1
+Slopes.TV.distro	Slopes TV	1
+SmartLifeStyleTV.us@SD	Smart LifeStyle TV	0
+SmithsonianChannelSelects.us@SD	Smithsonian Channel Selects	0
 SmurfTV.us@SD	Smurf TV	1
 SonyMovies.us@SD	Sony Movies (United States)	1
-SpektraTV.es@SD	SpektraTV	0
+SoundViewCommunityMedia.us@SD	Sound View Community Media	0
+Soweto.TV.za	Soweto TV	1
+SpikeOutdoors.us@SD	Spike Outdoors	0
+SpikePlutoTV.us@SD	Spike Pluto TV	0
 SpiritTV.us@SD	Spirit TV	0
 SpongeBobSquarePants.us@CA	SpongeBob SquarePants	1
-SportsFirstTV.us@SD	Sports First TV	0
-SportsGrid.us2	SportsGrid	0
+SportsFirstTV.us@SD	Sports First TV	1
+SportsGrid.us2	SportsGrid	1
 StLuciePublicSchools.us@SD	St Lucie Public Schools	0
-Star.Sports.Khel.in	Star Sports Khel	0
-Star101FM.gu@SD	Star 101 FM	0
+StarAction.us@SD	Star Action	1
 StarTrek.us@US	Star Trek US	0
 StarTrekDeepSpaceNine.us@SD	Star Trek: Deep Space Nine	1
 StarTrekTheNextGeneration.us@SD	Star Trek: The Next Generation	1
 StarTrekVoyager.us@SD	Star Trek: Voyager	1
-StarVijay.in@UK	Star Vijay UK	0
+Starz.Comedy.HD.us2	Starz Comedy	0
+Starz.HD.us2	Starz West	0
 StarzKidsFamily.us@East	Starz Kids & Family	1
-Stingray.Remember.the.’80s.ca2	Stingray Remember the 80s	0
-Stingray.iConcerts.HD.be	Stingray iConcerts HD	0
-StingrayCityscapes.ca@HD	Stingray Cityscapes	0
-StingrayCozyCafe.ca@HD	Stingray Cozy Cafe	0
 StingrayGreatestHolidayHits.us@SD	Stingray Greatest Holiday Hits	0
-StingrayTikTokRadio.ca@HD	Stingray TikTok Radio	0
 Stories.by.AMC.us2	Stories by AMC	0
-Strongman.us@UK	Strongman UK	0
-StrongmanChampionsLeague.uk@SD	Strongman Champions League	0
+StoryTelevision.us@KPVMLD	Story Television KPVM-LD	0
+StoryTelevision.us@WCIUTV	Story Television WCIU-TV	0
+Strongman.us@UK	Strongman UK	1
 SuperSimpleSongs.us@SD	Super Simple Songs	1
-SuperToons.bg@SD	Super Toons	1
 SupernaturalDrama.us@SD	Supernatural Drama	0
-SuperscreenTV.ng@SD	Superscreen TV	0
-SwerveSports.us@SD	Swerve Sports	0
-TELEHIT.HD.uy	TeleHit	0
+SwerveSports.us@SD	Swerve Sports	1
+TAPTVChannel23.us@SD	TAP TV Channel 23	0
+TAPTVChannel24.us@SD	TAP TV Channel 24	0
+TAPTVChannel25.us@SD	TAP TV Channel 25	0
+TBNArmenia.us@SD	TBN Armenia	0
+TBNPacific.us@SD	TBN Pacific	0
+TED.us@SD	TED	0
 TGJunior.us@SD	TG Junior	1
-TSNTheOcho.ca@SD	TSN The Ocho	0
+TLNMediaChicago.us@SD	TLN Media Chicago	0
+TLNMediaSanFrancisco.us@SD	TLN Media San Francisco	0
+TODAY.ALL.DAY.us	TODAY All Day	1
 TUTV.us@SD	TUTV	0
+TV.4.al	TV4 (United States)	1
 TVBRICSEnglish.in@SD	TV BRICS English	1
-TVCARiBKidsTeens.sx@SD	TVCARiB Kids & Teens	1
 TVLandDrama.us@SD	TV Land Drama	1
-TVOKids.ca@SD	TVOKids	1
-TVTodayJanakpur.np@SD	TV Today Janakpur	0
-TalentTV.lk@HD	Talent TV	0
+TVLandSitcoms.us@SD	TV Land Sitcoms	0
+Tastemade.Travel.us2	Tastemade Travel	0
+Tastemade.us2	Tastemade	0
+TeenMom.us@SD	Teen Mom	0
 TeleBoston.us@SD	Tele Boston	0
 Telecyan.us@HD	Telecyan	0
 TelemundoTelenovelasClasicas.us@SD	Telemundo Telenovelas Clasicas	0
-Teletubbies.uk@SD	Teletubbies	1
-Tennis.Channel.HD.us2	Tennis Channel +2	0
-Thats70s.au	That's 70s	0
-Thats80s.au	That's 80s	0
+TemeculaTV.us@SD	Temecula TV	0
+Tempe11.us@SD	Tempe 11	0
+Tennis.Channel.HD.us2	Tennis Channel +2	1
+The.Archive.us2	The Archive	0
 The.Nest.us2	The Nest	0
+The.Weather.Channel.HD.us2	The Weather Channel	1
+The.Word.Network.us2	The Word Network	0
 TheAmazingRace.us@SD	The Amazing Race	0
+TheAndyGriffithShow.us@SD	The Andy Griffith Show	0
 TheChallenge.us@CA	The Challenge CA	0
 TheChallenge.us@SD	The Challenge	0
-TheIndonesiaChannel.id@SD	The Indonesia Channel	0
+TheFirstTV.us@SD	The First TV	1
+TheGrioTV.us@FAST	TheGrio TV FAST	0
+TheGrioTV.us@SD	TheGrio TV	0
+TheHillTV.us@SD	The Hill TV	0
 TheJudgeJudyChannel.us@CA	The Judge Judy Channel CA	0
 TheJudgeJudyChannel.us@SD	The Judge Judy Channel	0
+TheLoveBoat.us@SD	The Love Boat	0
 TheNewDetectives.us@CA	The New Detectives CA	0
+TheNowNetwork.us@SD	The Now Network	0
 ThePetCollective.au	The Pet Collective	0
 ThePetCollective.us@Australia	The Pet Collective Australia	0
 ThePetCollective.us@India	The Pet Collective India	0
 ThePetCollective.us@UK	The Pet Collective UK	0
 ThePriceIsRight.us@CA	The Price Is Right CA	0
 ThePriceIsRightTheBarkerEra.us@SD	The Price Is Right: The Barker Era	0
-TheRetroChannel.pr@HD	The Retro Channel	0
+TheWalkTV.us@SD	The Walk TV	0
 TheWildWildWest.us@SD	The Wild Wild West	1
+TheYoungTurks.us@SD	The Young Turks	1
 ThreesCompany.us@CA	Three's Company CA	0
 ThreesCompany.us@SD	Three's Company	0
-TjilTV.na@SD	Tjil TV	0
-Today.Radio.lu	Today Radio	0
-TomAndJerry.do@HD	Tom And Jerry	1
 ToonGoggles.us@SD	ToonGoggles	1
+ToonTime.us@SD	Toon Time	1
+ToonamiAftermath.us@East	Toonami Aftermath	1
+ToonamiAftermath.us@West	Toonami Aftermath West	1
 Tooncast.us@Panregional	Tooncast	1
+TopStoriesbyNewsy.us@SD	Top Stories by Newsy	1
 Tosh0.us@SD	Tosh.0	0
 ToughJobs.us@SD	Tough Jobs	0
-Trace.Africa.fr	Trace Africa	0
-Trace.Gospel.fr	Trace Gospel Nigeria and East Africa	0
-Trace.Sport.Stars.HD.(BIH).ba	Trace Sport Stars SD	0
-Trace.UK.us	Trace UK	0
-Trace.Urban.fr	Trace Urban International HD	0
-TraceNgoma.fr@SD	Trace Ngoma	0
-True.Crime.uk	True Crime	0
-TurismoHD.do@HD	Turismo HD	0
+True.History.distro	True History	0
+Tshwane.TV.za	Tshwane TV	1
 UCTV.us@SD	UCTV	0
-Unbeaten.au	Unbeaten	0
+UNIVERSAL.CINEMA.HD..uy	Universal Cinema	1
+Unbeaten.au	Unbeaten	1
 UndercoverBossGlobal.us@UK	Undercover Boss Global	0
 UnsolvedMysteries.us@UK	Unsolved Mysteries UK	0
-VAMTV.cw@SD	VAM TV	0
 VH010.us@HD	VH010	0
 VH1.HD.us2	VH1	0
 VH1QueensofReality.us@SD	VH1 Queens of Reality	0
-Vantage.Base.cz	Vantage Base	0
-Vantage.Rock.cz	Vantage Rock	0
-VantageMusic.ee@UK	Vantage Music UK	0
-VantageXmas.ee@SD	Vantage Xmas	0
+VICETV.us@SD	VICE TV	0
+VSiN.us@SD	VSiN	0
 Vevo.2K.us2	Vevo 2K	0
 Vevo.70s.us2	Vevo '70s	0
 Vevo.80s.us2	Vevo '80s	0
@@ -607,70 +917,86 @@ Vevo.R.andB.us2	Vevo R&B	0
 Vevo.True.School.Hip-Hop.us2	Vevo True School Hip-Hop	0
 VevoRetroRock.us@SD	Vevo Retro Rock	0
 VideoMixTV.us@SD	Video Mix TV	0
-VoyoEvents.ro@SD	Voyo Events	0
-VyasChannel.in@SD	Vyas Channel	0
-W-sport.lu	W-Sport	0
+VoATV.us@SD	VoA TV	1
+W-sport.lu	W-Sport	1
+W14DKD141.us@HD	W14DK-D 14.1	0
+W14DKD142.us@SD	W14DK-D 14.2	1
+WATCDT572.us@HD	WATC-DT 57.2	0
+WBTV641.us@HD	WBTV 64.1	0
 WE.tv.HD.us2	We TV	0
+WFTSTV321.us@HD	WFTS-TV 32.1	1
+WGGSTV161.us@HD	WGGS-TV 16.1	0
+WLNGRadio.us@SD	WLNG Radio	0
+WPLG101.us@HD	WPLG 10.1	1
 WPSTV.us@SD	WPS-TV	0
 WVCULP.us@SD	WVCU-LP	0
+WVVHCD181.us@HD	WVVH-CD 18.1	0
 WWONTVChannel48.us@SD	WWON-TV Channel 48	0
 WatchitKID.us@SD	Watch it KID!	1
 WatchitScream.us@SD	Watch it Scream!	1
+WeHoTV.us@SD	WeHoTV	0
+Weather.Spy.us	WeatherSpy (United States)	1
+WeatherNation.us@SD	WeatherNation	1
+WesternTV.us@SD	Western TV	0
+Whiplash.us@HD	Whiplash	0
 WhiplashCinema.us@SD	Whiplash Cinema	1
+WhiplashII.us@SD	Whiplash II	0
 WildEarth.za	WildEarth	0
 WildNOut.us@SD	Wild 'N Out	0
 WildatHeart.us@UK	Wild at Heart	0
-World.Poker.Tour.us	World Poker Tour UK	0
+WillametteFallsMediaCenter.us@SD	Willamette Falls Media Center	0
+WindowTV.us@SD	Window TV	0
+World.Poker.Tour.us	World Poker Tour UK	1
+WorldHarvestTV.us@SD	World Harvest TV	0
 WuTangCollection.us@SD	Wu Tang Collection	1
-X1027FM.aw@SD	X 102.7 FM	0
-XFC.TV.distro	XFC TV	0
-XPTV1.es@SD	XPTV1	0
-XPTV2.es@SD	XPTV2	0
-XPTVUS.es@SD	XPTV US	0
+XFC.TV.distro	XFC TV	1
 XploreTV.us@SD	Xplore TV	0
 YTATV.us@SD	YTA TV	0
+Yes.Network.us2	Yes Network	0
 YoMTV.us@CA	Yo! MTV CA	0
 YoMTV.us@SD	Yo! MTV	0
+YouDotGov.us@SD	YouDotGov	1
 YoungHollywood.us@SD	Young Hollywood	0
 YoutooAmerica.us@KVVBLD	Youtoo America KVVB-LD	0
-ZeeOne.uk@UK	Zee One	0
-ZooMoo.sg@SD	ZooMoo	1
-[323].TRACE.Mziki.ke	Trace Mziki	0
-[325].TRACE.Naija.ke	Trace Naija	0
-[333].Trace.Jama.ke	Trace Jama	0
+Yuma77.us@SD	Yuma77	1
+YumaChannel72.us@SD	Yuma Channel 72	1
+YumaChannel73.us@SD	Yuma Channel 73	1
+[COMCLN].Comedy.Dynamics.PEACOCK	Comedy Dynamics	0
+[PK3].SNL.Vault.PEACOCK	SNL Vault	0
 [TBRCSTR].The.Bob.Ross.Channel.PEACOCK	The Bob Ross Channel	0
 [THISOH].This.Old.House.PEACOCK	This Old House	0
-bTV.bg	BTV (Uganda)	0
-beIN.Sports.USA.HD.us2	beIN Sports USA	0
-beINSportsEnglish1.qa@SD	beIN Sports English 1	0
-beINSportsEnglish2.qa@SD	beIN Sports English 2	0
-beINSportsEnglish3.qa@SD	beIN Sports English 3	0
-beINSportsXtra.au	beIN SPORTS XTRA	0
-ducktv.sk@HD	ducktv HD	1
-ducktv.sk@SD	ducktv	1
+beIN.Sports.USA.HD.us2	beIN Sports USA	1
+beINSportsXtra.au	beIN SPORTS XTRA	1
+bonappetit.us@SD	bon appetit	0
+documentary.HD.ca2	Documentary+	0
 iCarly.us@SD	iCarly SD	0
-iHypnosisTV.uk@SD	iHypnosis TV	0
 iON.TV.uk	ION TV	0
-meWATCHLIVE1.sg@SD	meWATCH LIVE 1	0
 plex.tv.48.Hours.plex	48 Hours	0
 plex.tv.ALLBLK.Gems.plex	ALLBLK Gems	0
+plex.tv.ANIME.x.HIDIVE.plex	Anime x HIDIVE	1
+plex.tv.AccuWeather.NOW.plex	AccuWeather NOW	1
 plex.tv.All.Weddings.We.TV.plex	All Weddings WE tv	0
 plex.tv.Antiques.Roadshow.UK.plex	Antiques Roadshow UK	0
 plex.tv.Are.We.There.Yet?.plex	Are We There Yet?	0
 plex.tv.AsianCrush.plex	AsianCrush	0
 plex.tv.At.Home.with.Family.Handyman.plex	At Home with Family Handyman	0
+plex.tv.BBC.Food.plex	BBC Food	0
+plex.tv.BBC.Home.&.Garden.plex	BBC Home & Garden	0
 plex.tv.BUZZR.plex	Buzzr	0
+plex.tv.Bloomberg.Originals.plex	Bloomberg Originals SD	1
 plex.tv.Bondi.Rescue.plex	Bondi Rescue	0
 plex.tv.Bounce.XL.plex	Bounce XL	0
+plex.tv.CBS.News.24/7.plex	CBS News 24/7	1
+plex.tv.CNN.Originals.plex	CNN Originals	1
+plex.tv.Crunchyroll.plex	Crunchyroll	1
 plex.tv.Dark.Matter.TV.plex	Dark Matter TV	0
 plex.tv.Deal.Or.No.Deal.plex	Deal or No Deal	0
 plex.tv.Degrassi.plex	Degrassi	0
 plex.tv.Dog.the.Bounty.Hunter.plex	Dog the Bounty Hunter	0
-plex.tv.FIFA+.plex	FIFA+	0
-plex.tv.FTF.Sports.plex	FTF Sports	0
+plex.tv.FTF.Sports.plex	FTF Sports	1
 plex.tv.Farscape.plex	Farscape	0
 plex.tv.Fear.Factor.plex	Fear Factor	0
-plex.tv.Fubo.Sports.Network.plex	Fubo Sports Network HD	0
+plex.tv.Fubo.Sports.Network.plex	Fubo Sports Network HD	1
 plex.tv.Game.Show.Central.plex	Game Show Central	0
 plex.tv.Grit.Xtra.plex	Grit Xtra	0
 plex.tv.HOT.BENCH.plex	Hot Bench	0
@@ -682,42 +1008,57 @@ plex.tv.ION.Plus.plex	ION Plus	0
 plex.tv.Impossible.-.Quiz.Show.plex	Impossible Quiz Show	0
 plex.tv.Iron.Chef.plex	Iron Chef	0
 plex.tv.Johnny.Carson.TV.plex	Johnny Carson TV	0
+plex.tv.Law.&.Crime.plex	Law & Crime	0
 plex.tv.Lone.Star.plex	Lone Star	0
 plex.tv.MST3K.plex	MST3K	0
 plex.tv.Midnight.Pulp.plex	Midnight Pulp	0
 plex.tv.Midsomer.Murders.plex	Midsomer Murders	0
-plex.tv.Monster.Jam.plex	Monster Jam	0
+plex.tv.Monster.Jam.plex	Monster Jam	1
 plex.tv.NEW.K-POP.plex	NEW K-POP	0
-plex.tv.NFL.Channel.plex	NFL Channel	0
+plex.tv.NEW.K.MOVIES.plex	NEW K.MOVIES	1
+plex.tv.NFL.Channel.plex	NFL Channel	1
 plex.tv.Nash.Bridges.plex	Nash Bridges	0
+plex.tv.News.12.New.York.plex	News12+ New York	1
 plex.tv.On.Patrol:.Live.plex	On Patrol: Live	0
-plex.tv.Overtime.plex	Overtime	0
+plex.tv.Overtime.plex	Overtime	1
 plex.tv.PBS.Antiques.Roadshow.plex	PBS Antiques Roadshow	0
 plex.tv.PBS.Nature.plex	PBS Nature	0
-plex.tv.PFL.MMA.plex	PFL MMA	0
-plex.tv.PGA.TOUR.plex	PGA Tour	0
-plex.tv.Pac-12.Insider.plex	Pac-12 Insider	0
-plex.tv.PokerGO.plex	PokerGo	0
-plex.tv.Qwest.TV.plex	Qwest TV	0
-plex.tv.RACER.Select.plex	Racer Select	0
+plex.tv.PBS.Travel.plex	PBS Travel	0
+plex.tv.PFL.MMA.plex	PFL MMA	1
+plex.tv.PGA.TOUR.plex	PGA Tour	1
+plex.tv.Pac-12.Insider.plex	Pac-12 Insider	1
+plex.tv.PokerGO.plex	PokerGo	1
+plex.tv.Portlandia.plex	Portlandia	0
+plex.tv.PursuitUP.plex	PursuitUP	0
+plex.tv.RACER.Select.plex	Racer Select	1
+plex.tv.REELZ.Famous.&.Infamous.plex	Reelz Famous & Infamous	0
+plex.tv.RetroCrush.plex	RetroCrush	1
 plex.tv.Revry.Latinx.plex	Revry LatinX	0
-plex.tv.Stadium.plex	Stadium	0
-plex.tv.Stingray.Holidayscapes.plex	Stingray Holidayscapes	0
-plex.tv.Swerve.Combat.plex	Swerve Combat	0
-plex.tv.Tennis.Channel.2.plex	Tennis Channel 2	0
+plex.tv.SPEEDVISION.plex	SPEEDVISION	0
+plex.tv.Sonic.TV.plex	Sonic TV	1
+plex.tv.Spark.TV.Light.&.Love.plex	Spark TV Light & Love	0
+plex.tv.Stadium.plex	Stadium	1
+plex.tv.Swerve.Combat.plex	Swerve Combat	1
+plex.tv.Tennis.Channel.2.plex	Tennis Channel 2	1
 plex.tv.The.Addams.Family.plex	The Addams Family	0
 plex.tv.The.Asylum.plex	The Asylum	0
+plex.tv.The.Carol.Burnett.Show.plex	The Carol Burnett Show	0
 plex.tv.The.Conners.plex	The Conners	0
-plex.tv.The.Graham.Norton.Show.plex	The Graham Norton Show	0
+plex.tv.The.Design.Network.plex	The Design Network	0
+plex.tv.The.Jamie.Oliver.Channel.plex	The Jamie Oliver Channel	0
 plex.tv.The.New.Detectives.plex	The New Detectives	0
 plex.tv.The.Price.is.Right.plex	The Price Is Right	0
 plex.tv.The.Rifleman.plex	The Rifleman	0
 plex.tv.The.Walking.Dead.Universe.plex	The Walking Dead Universe	0
 plex.tv.Tiny.House.Nation.plex	Tiny House Nation	0
-plex.tv.Top.Gear.plex	Top Gear	0
+plex.tv.USA.TODAY.plex	USA TODAY	1
+plex.tv.Unidentified.plex	Unidentified	0
 plex.tv.Unsolved.Mysteries.plex	Unsolved Mysteries	0
+plex.tv.Waypoint.TV.plex	Waypoint TV	0
 plex.tv.Weeds.&.Nurse.Jackie.plex	Weeds & Nurse Jackie	0
-plex.tv.Willow.Sports.plex	Willow Sports	0
+plex.tv.Willow.Sports.plex	Willow Sports	1
 plex.tv.WipeoutXtra.plex	Wipeout Xtra	0
+plex.tv.Women`s.Sports.Network.plex	Women's Sports Network	0
+plex.tv.Yahoo.Finance.plex	Yahoo! Finance	1
+plex.tv.Yu-Gi-Oh!.plex	Yu-Gi-Oh!	1
 pocketwatch.us@SD	pocket.watch	1
-talkSPORT.uk	talkSPORT	0
